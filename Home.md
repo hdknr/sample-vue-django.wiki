@@ -19,3 +19,4 @@
     - [カスタムディレクティブ](https://jp.vuejs.org/v2/guide/custom-directive.html)
     - [ミックスイン](https://jp.vuejs.org/v2/guide/mixins.html)
     - [プラグイン](https://jp.vuejs.org/v2/guide/plugins.html)
+    - [単一ファイルコンポーネント](https://jp.vuejs.org/v2/guide/single-file-components.html)
