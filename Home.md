@@ -4,3 +4,4 @@
 
     - [はじめに](https://jp.vuejs.org/v2/guide/index.html)
     - [Vueインスタンス](https://jp.vuejs.org/v2/guide/instance.html)([lifecycle](lifecycle))
+    - [テンプレート](https://jp.vuejs.org/v2/guide/syntax.html)
