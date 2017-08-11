@@ -18,3 +18,4 @@
     - [描画関数](https://jp.vuejs.org/v2/guide/render-function.html) (`render` )
     - [カスタムディレクティブ](https://jp.vuejs.org/v2/guide/custom-directive.html)
     - [ミックスイン](https://jp.vuejs.org/v2/guide/mixins.html)
+    - [プラグイン](https://jp.vuejs.org/v2/guide/plugins.html)
