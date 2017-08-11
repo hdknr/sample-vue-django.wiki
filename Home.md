@@ -22,4 +22,4 @@
     - [単一ファイルコンポーネント](https://jp.vuejs.org/v2/guide/single-file-components.html)
     - [プロダクション(配置)](https://jp.vuejs.org/v2/guide/deployment.html)
     - [ルーティング](https://jp.vuejs.org/v2/guide/routing.html)
-    - [状態管理](https://jp.vuejs.org/v2/guide/state-management.html)
+    - [状態管理](https://jp.vuejs.org/v2/guide/state-management.html) ([vuex](https://github.com/vuejs/vuex))
