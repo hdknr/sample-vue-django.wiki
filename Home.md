@@ -20,3 +20,4 @@
     - [ミックスイン](https://jp.vuejs.org/v2/guide/mixins.html)
     - [プラグイン](https://jp.vuejs.org/v2/guide/plugins.html)
     - [単一ファイルコンポーネント](https://jp.vuejs.org/v2/guide/single-file-components.html)
+    - [プロダクション(配置)](https://jp.vuejs.org/v2/guide/deployment.html)
