@@ -4,7 +4,7 @@
 
     - [はじめに](https://jp.vuejs.org/v2/guide/index.html)
     - [Vueインスタンス](https://jp.vuejs.org/v2/guide/instance.html)([lifecycle](lifecycle))
-    - [テンプレート](https://jp.vuejs.org/v2/guide/syntax.html)
+    - [テンプレート](template)
     - [算出プロパティとウォッチャ](https://jp.vuejs.org/v2/guide/computed.html)
     - [クラス/スタイル バインディング](https://jp.vuejs.org/v2/guide/class-and-style.html)
     - [条件](https://jp.vuejs.org/v2/guide/conditional.html) (`v-if`, `v-else`, `v-else-if`, `<template>`, `v-show` ...)
