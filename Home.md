@@ -1,3 +1,5 @@
 # vue.js
 
 - [ガイド](https://jp.vuejs.org/v2/guide/)
+
+    - [はじめに](https://jp.vuejs.org/v2/guide/index.html)
