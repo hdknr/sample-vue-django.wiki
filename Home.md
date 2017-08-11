@@ -13,3 +13,4 @@
     - [フォーム](https://jp.vuejs.org/v2/guide/forms.html)(`v-model`)
     - [コンポーネント](https://jp.vuejs.org/v2/guide/components.html)
     - [リアクティブ](https://jp.vuejs.org/v2/guide/reactivity.html)
+    - [トランジション](https://jp.vuejs.org/v2/guide/transitions.html)
