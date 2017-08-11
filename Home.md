@@ -15,7 +15,7 @@
     - [リアクティブ](https://jp.vuejs.org/v2/guide/reactivity.html)
     - [トランジション](https://jp.vuejs.org/v2/guide/transitions.html)
     - [状態トランジション](https://jp.vuejs.org/v2/guide/transitioning-state.html)
-    - [描画関数](https://jp.vuejs.org/v2/guide/render-function.html) (`render` )
+    - [描画関数](https://jp.vuejs.org/v2/guide/render-function.html) (`render`, [JSX](https://jp.vuejs.org/v2/guide/render-function.html#JSX) )
     - [カスタムディレクティブ](https://jp.vuejs.org/v2/guide/custom-directive.html)
     - [ミックスイン](https://jp.vuejs.org/v2/guide/mixins.html)
     - [プラグイン](https://jp.vuejs.org/v2/guide/plugins.html)
