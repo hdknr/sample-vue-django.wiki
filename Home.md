@@ -14,3 +14,4 @@
     - [コンポーネント](https://jp.vuejs.org/v2/guide/components.html)
     - [リアクティブ](https://jp.vuejs.org/v2/guide/reactivity.html)
     - [トランジション](https://jp.vuejs.org/v2/guide/transitions.html)
+    - [状態トランジション](https://jp.vuejs.org/v2/guide/transitioning-state.html)
