@@ -1,0 +1,2 @@
+- [テンプレートガイド](https://jp.vuejs.org/v2/guide/syntax.html)
+- [Vue.js が templateURL をサポートしない理由](https://jp.vuejs.org/2015/10/28/why-no-template-url/)
