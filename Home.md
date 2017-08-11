@@ -25,3 +25,4 @@
     - [状態管理](https://jp.vuejs.org/v2/guide/state-management.html) ([vuex](https://github.com/vuejs/vuex))
     - [ユニットテスト](https://jp.vuejs.org/v2/guide/unit-testing.html)
     - [サーバーサイド](https://jp.vuejs.org/v2/guide/ssr.html) ([nuxt.js](https://nuxtjs.org/))
+    - [TypeScript](https://jp.vuejs.org/v2/guide/typescript.html)
